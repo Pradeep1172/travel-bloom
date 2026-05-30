@@ -1,0 +1,17 @@
+{
+  "name": "project_coursera",
+  "version": "1.0.0",
+  "description": "TravelBloom - Travel Recommendation Website Capstone Project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "travel",
+    "recommendation",
+    "coursera",
+    "capstone"
+  ],
+  "author": "Pradeep",
+  "license": "ISC"
+}
