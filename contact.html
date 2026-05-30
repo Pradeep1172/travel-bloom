@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with TravelBloom. Drop us a message, email, or call us directly to start planning your perfect customized vacation.">
+  <title>Contact Us | TravelBloom</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Navigation Bar Header -->
+  <header>
+    <div class="nav-container">
+      <!-- Brand Logo -->
+      <a href="index.html" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+        </svg>
+        Travel<span>Bloom</span>
+      </a>
+
+      <!-- Navigation Links Menu -->
+      <nav>
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="index.html">Home</a></li>
+          <li class="nav-item"><a href="about.html">About Us</a></li>
+          <li class="nav-item active"><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Navigation Search Form -->
+      <div class="search-form">
+        <input type="text" id="search-input" class="search-input" placeholder="Search beach, temple, country..." aria-label="Search destinations">
+        <button type="button" id="search-btn" class="btn btn-primary" aria-label="Search button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          Search
+        </button>
+        <button type="button" id="clear-btn" class="btn btn-clear" aria-label="Clear search">
+          Clear
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <h1>Contact Our Team</h1>
+    <p>We are here to answer your questions and design your dream getaway.</p>
+  </section>
+
+  <!-- Main Contact Grid -->
+  <main class="contact-section">
+    <!-- Contact Information Column -->
+    <div class="contact-info">
+      <h2>Let's Plan Your Journey</h2>
+      <p>Have inquiries about our destinations, custom pricing packages, or boutique booking options? Fill out the form or drop us an email or telephone call. Our travel guides are standing by.</p>
+      
+      <div class="contact-details">
+        <!-- Physical Address -->
+        <div class="contact-detail-item">
+          <div class="contact-icon-wrapper">
+            <svg class="contact-icon" viewBox="0 0 24 24">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+          </div>
+          <div class="contact-detail-text">
+            <h4>Our Headquarters</h4>
+            <p>100 Wanderlust Blvd, Suite 400, New York, NY 10001</p>
+          </div>
+        </div>
+
+        <!-- Phone Support -->
+        <div class="contact-detail-item">
+          <div class="contact-icon-wrapper">
+            <svg class="contact-icon" viewBox="0 0 24 24">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+          </div>
+          <div class="contact-detail-text">
+            <h4>Call Us Directly</h4>
+            <p>+1 (800) 555-ROAM &nbsp;|&nbsp; +1 (212) 555-0199</p>
+          </div>
+        </div>
+
+        <!-- Email Address -->
+        <div class="contact-detail-item">
+          <div class="contact-icon-wrapper">
+            <svg class="contact-icon" viewBox="0 0 24 24">
+              <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+          </div>
+          <div class="contact-detail-text">
+            <h4>Support Email</h4>
+            <p>concierge@travelbloom.com &nbsp;|&nbsp; info@travelbloom.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form Card Column -->
+    <div class="contact-card">
+      <h3>Drop Us A Message</h3>
+      <p>Fill out this form and a travel designer will respond within 12 hours.</p>
+      
+      <form id="contact-form" action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Your Full Name</label>
+          <input type="text" id="name" class="form-control" placeholder="e.g. John Doe" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Your Email Address</label>
+          <input type="email" id="email" class="form-control" placeholder="e.g. john@example.com" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="message">How can we help you?</label>
+          <textarea id="message" class="form-control" placeholder="Tell us about your dream destination, budget, or travel plans..." required></textarea>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.85rem;">
+          Send Travel Inquiry
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>Travel<span>Bloom</span></h3>
+        <p>Connecting curious wanderers with extraordinary, highly-vetted boutique travel experiences worldwide.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">FAQs</a></li>
+          <li><a href="contact.html">Support Center</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 TravelBloom Inc. All rights reserved.</p>
+      <p>Coursera Web Development Final Project Submission</p>
+    </div>
+  </footer>
+
+</body>
+</html>
